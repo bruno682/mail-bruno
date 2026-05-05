@@ -1,0 +1,169 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR">
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Apresentação Bruno</title>
+  <style type="text/css">
+    /* Estilos de backup para leitores que aceitam <style> */
+    body {margin: 0; padding: 0; min-width: 100% !important;}
+    img {height: auto; line-height: 100%; outline: none; text-decoration: none;}
+    table {border-collapse: collapse !important;}
+
+  @keyframes moverBolinha {
+  /* SUBIDA 1: Vai para o lado e para o alto devagar */
+  0% { 
+    transform: translate(0, 0); 
+    animation-timing-function: cubic-bezier(0.25, 0.46, 0.45, 0.94); 
+  }
+  
+  /* TOPO 1: Onde ela "flutua" um instante */
+  25% { 
+    transform: translate(30px, -100px); 
+    animation-timing-function: cubic-bezier(0.55, 0.085, 0.68, 0.53); 
+  }
+
+  /* QUEDA 1: Cai acelerando */
+  50% { 
+    transform: translate(60px, 0px); 
+    animation-timing-function: cubic-bezier(0.25, 0.46, 0.45, 0.94); 
+  }
+
+  /* TOPO 2 (Volta): Sobe de novo perdendo força */
+  75% { 
+    transform: translate(30px, -100px); 
+    animation-timing-function: cubic-bezier(0.55, 0.085, 0.68, 0.53); 
+  }
+
+  /* CHÃO: Volta ao início acelerando */
+  100% { 
+    transform: translate(0, 0); 
+  }
+}
+
+.bolinha-animada {
+  -webkit-animation: moverBolinha 3s infinite;
+  animation: moverBolinha 3s infinite;
+}
+
+    .bolinha-animada {
+      animation: moverBolinha 4s ease-in-out infinite;
+    }
+  </style>
+</head>
+<body style="margin: 0; padding: 0; background-color: #ffffff;">
+  <table border="0" cellpadding="0" cellspacing="0" width="100%" style="table-layout: fixed;">
+    <tr>
+      <td align="center">
+        
+        <!-- CONTAINER PRINCIPAL (600px de largura) -->
+        <table border="0" cellpadding="0" cellspacing="0" width="600" style="width: 100%; max-width: 600px;">
+          
+          <!-- BLOCO 1: IMAGEM HEADER (O SEU PNG) -->
+          <tr>
+            <td align="center" style="padding: 0 0 40px 0;">
+              <!-- SUBSTITUA O LINK ABAIXO PELO LINK DO SEU PNG HOSPEDADO ONLINE -->
+              <img src="https://raw.githubusercontent.com/bruno682/assets-email/main/Fundo%20mail.png" alt="Who is Bruno?" width="600" style="display: block; width: 100%; max-width: 600px; height: auto;" />
+            </td>
+          </tr>
+
+             <!-- BLOCO 2: TEXTO PRINCIPAL -->
+          <tr>
+            <td align="center" style="padding: 0 20px 40px 20px; font-family: Helvetica, Arial, sans-serif; font-size: 24px; line-height: 32px; color: #333333;">
+              Interaction Designer
+            </td>
+          </tr>
+
+          <!-- BLOCO 3: A BOLINHA ANIMADA -->
+          <tr>
+            <td align="center" style="padding-top: 100px; padding-right: 60px;">
+              <!-- Usando uma imagem para a bolinha. Gmail pode não rodar a animação CSS, mas mostrará a bolinha -->
+              <table border="0" cellpadding="0" cellspacing="0">
+                <tr>
+                  <td class="bolinha-animada" style="display: block; width: 35px; height: 35px;">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="35" height="35" viewBox="0 0 35 35" fill="none">
+                      <g filter="url(#filter0_ii_221_11)">
+                        <circle cx="17.5" cy="17.5" r="17.5" fill="white"/>
+                      </g>
+                      <defs>
+                        <filter id="filter0_ii_221_11" x="0" y="-7" width="41" height="42" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+                          <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+                          <feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+                          <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+                          <feMorphology radius="3" operator="erode" in="SourceAlpha" result="effect1_innerShadow_221_11"/>
+                          <feOffset dx="6" dy="-6"/>
+                          <feGaussianBlur stdDeviation="9.5"/>
+                          <feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+                          <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.64 0"/>
+                          <feBlend mode="normal" in2="shape" result="effect1_innerShadow_221_11"/>
+                          <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+                          <feMorphology radius="10" operator="erode" in="SourceAlpha" result="effect2_innerShadow_221_11"/>
+                          <feOffset dx="6" dy="-7"/>
+                          <feGaussianBlur stdDeviation="6.5"/>
+                          <feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+                          <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.85 0"/>
+                          <feBlend mode="normal" in2="effect1_innerShadow_221_11" result="effect2_innerShadow_221_11"/>
+                        </filter>
+                      </defs>
+                    </svg>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- BLOCO 4: IMAGEM HEADER (O SEU GIF) -->
+          <tr>
+            <td align="center" style="padding: 40px 0;">
+              <!-- SUBSTITUA O LINK ABAIXO PELO LINK DO SEU GIF HOSPEDADO ONLINE -->
+              <img src="https://raw.githubusercontent.com/bruno682/assets-email/main/Bruno%20mail%204.gif" alt="Who is Bruno?" width="600" style="display: block; width: 100%; max-width: 600px; height: auto;" />
+            </td>
+          </tr>
+          <!-- BLOCO 5: TEXTO PRINCIPAL -->
+          <tr>
+            <td align="center" style="padding: 0 20px 40px 20px; font-family: Helvetica, Arial, sans-serif; font-size: 16px; line-height: 24px; color: #333333;">
+              My profession is to continuously learn and move forward.<br />
+              <span style="font-size: 16px; line-height: 24px;">Através da imaginação consistente e do trabalho diário, eu cresço e evoluo para uma versão melhor de mim mesmo a cada dia.</span>
+            </td>
+          </tr>
+          <!-- BLOCO 6: O BOTÃO (CTA) -->
+          <tr>
+            <td align="center" style="padding-bottom: 60px;">
+              <table border="0" cellpadding="0" cellspacing="0">
+                <tr>
+                  <td align="center" bgcolor="#000000" style="border-radius: 20px; padding: 12px 30px;">
+                    <a href="http://SEU_SITE_AQUI.com" target="_blank" style="font-family: Helvetica, Arial, sans-serif; font-size: 16px; color: #ffffff; text-decoration: none; font-weight: bold; display: inline-block;">
+                      Get to know
+                    </a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- BLOCO 5: RODAPÉ COM LINKS (Fundo Escuro) -->
+          <tr>
+            <td align="center" bgcolor="#032114" style="padding: 40px 20px; color: #ffffff; font-family: Helvetica, Arial, sans-serif;">
+              <!-- SEU LOGO AQUI -->
+              <img src="https://via.placeholder.com/60x60.png?text=LOGO" alt="Logo" width="60" style="display: block; padding-bottom: 30px;" />
+              
+              <table border="0" cellpadding="0" cellspacing="0" width="100%">
+                <tr>
+                  <td align="center" style="font-size: 14px; text-transform: uppercase;">
+                    <a href="#" target="_blank" style="color: #ffffff; text-decoration: none; padding: 0 10px;">Instagram</a>
+                    <a href="#" target="_blank" style="color: #ffffff; text-decoration: none; padding: 0 10px;">Linkedin</a>
+                    <a href="#" target="_blank" style="color: #ffffff; text-decoration: none; padding: 0 10px;">Behance</a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+        </table>
+        <!-- FIM DO CONTAINER PRINCIPAL -->
+        
+      </td>
+    </tr>
+  </table>
+</body>
+</html>
